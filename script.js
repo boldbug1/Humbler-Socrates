@@ -7,12 +7,12 @@ function generateQuote(power) {
 }
 
 function speak(text) {
-  // stop any ongoing speech
+
   speechSynthesis.cancel();
 
   const utterance = new SpeechSynthesisUtterance(text);
 
-  // optional tuning
+
   utterance.rate = 1;
   utterance.pitch = 1;
 
@@ -33,10 +33,10 @@ function handleGenerate() {
   speak(quote);
 }
 
-// button click
+
 button.addEventListener("click", handleGenerate);
 
-// enter key support
+
 input.addEventListener("keydown", (e) => {
   if (e.key === "Enter") {
     handleGenerate();
